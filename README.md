@@ -2,6 +2,16 @@
 
 AURA (Autonomous Unified Reasoning Agent) is a local-first AI agent for Windows. You give it a task in plain language and it does the work on your own PC: files, commands, reports, and a log of every step.
 
+## Screenshots
+
+![First run: pick a free Groq key or a local model](aura-setup.jpg)
+
+*First run: pick a free Groq key or download a local model.*
+
+![The dashboard: tasks, chat and health in one window](aura-dashboard.jpg)
+
+*The dashboard: tasks, chat and system health in one window.*
+
 ## Download
 
 Get the latest build from the [Releases](https://github.com/waseem-nseem/aura-release/releases) page. Download the zip, extract the whole folder, then run the AURA app inside it.
@@ -38,6 +48,16 @@ The build includes open-source libraries. Their licence texts are included with 
 # AURA — العربية
 
 أورا (AURA) وكيل ذكاء اصطناعي بيشتغل على جهازك، local-first، على ويندوز. بتديله مهمة بلغتك العادية وهو ينفذها على جهازك: ملفات، أوامر، تقارير، وسجل لكل خطوة.
+
+## صور من التطبيق
+
+![أول تشغيل: اختار مفتاح Groq المجاني أو نزّل موديل محلي](aura-setup.jpg)
+
+*أول تشغيل: اختار مفتاح Groq المجاني أو نزّل موديل محلي.*
+
+![الداشبورد: المهام والشات وحالة النظام في نافذة واحدة](aura-dashboard.jpg)
+
+*الداشبورد: المهام والشات وحالة النظام في نافذة واحدة.*
 
 ## التحميل
 
