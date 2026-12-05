@@ -4,7 +4,7 @@ AURA (Autonomous Unified Reasoning Agent) is a local-first AI agent for Windows.
 
 ## Screenshots
 
-![First run: pick a free Groq key or a local model](aura-setup.jpg)
+![First run: pick a free Groq key or a local model](aura-readme-setup-4fc02347.png)
 
 *First run: pick a free Groq key or download a local model.*
 
@@ -51,7 +51,7 @@ The build includes open-source libraries. Their licence texts are included with 
 
 ## صور من التطبيق
 
-![أول تشغيل: اختار مفتاح Groq المجاني أو نزّل موديل محلي](aura-setup.jpg)
+![أول تشغيل: اختار مفتاح Groq المجاني أو نزّل موديل محلي](aura-readme-setup-4fc02347.png)
 
 *أول تشغيل: اختار مفتاح Groq المجاني أو نزّل موديل محلي.*
 
