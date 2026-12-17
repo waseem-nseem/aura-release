@@ -14,9 +14,7 @@ AURA (Autonomous Unified Reasoning Agent) is a local-first AI agent for Windows.
 
 ## Download
 
-Get the latest build from the [Releases](https://github.com/waseem-nseem/aura-release/releases) page. Download the zip, extract the whole folder, then run the AURA app inside it.
-
-Do not run it from inside the zip, and do not move the exe out of its folder: the files next to it are part of the app.
+The previous builds have been withdrawn. There is nothing to download right now. A new build will be published here once it has been checked and found clean.
 
 ## How to run
 
@@ -61,9 +59,7 @@ The build includes open-source libraries. Their licence texts are included with 
 
 ## التحميل
 
-نزّل آخر نسخة من صفحة Releases. نزّل ملف الـ zip، فك ضغط الفولدر كله، وبعدين شغّل تطبيق AURA اللي جواه.
-
-متفكش الضغط وتشغّل من جوه الـ zip، ومتنقلش الـ exe لوحده: الملفات اللي جنبه جزء من التطبيق.
+النسخ القديمة اتشالت. مفيش حاجة متاحة للتحميل دلوقتي. النسخة الجديدة هتتنشر هنا بعد ما تتفحص وتطلع نضيفة.
 
 ## التشغيل
 
